@@ -17,3 +17,4 @@ We build fast, creator-friendly web tools and browser extensions for video edito
 - Quick Guide (Google Sites): https://sites.google.com/view/removebgmusic/
 - Overview Landing Page: https://remove-background-music.lovable.app/
 - Privacy Policy: https://removebackgroundmusic.app/privacy-policy
+- Curated Audio Directory: [Awesome AI Audio & Vocal Tools](https://github.com/removebackgroundmusic/awesome-ai-audio-and-vocal-tools)
