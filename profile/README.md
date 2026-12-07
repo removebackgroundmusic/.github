@@ -18,3 +18,4 @@ We build fast, creator-friendly web tools and browser extensions for video edito
 - Overview Landing Page: https://remove-background-music.lovable.app/
 - Privacy Policy: https://removebackgroundmusic.app/privacy-policy
 - Curated Audio Directory: [Awesome AI Audio & Vocal Tools](https://github.com/removebackgroundmusic/awesome-ai-audio-and-vocal-tools)
+- Firefox Add-ons Profile: [Mozilla Add-ons Developer Page](https://addons.mozilla.org/en-US/firefox/user/20371507/)
